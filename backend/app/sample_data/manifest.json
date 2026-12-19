@@ -1,0 +1,65 @@
+[
+  {
+    "id": "happy",
+    "label": "Happy (Mastery)",
+    "source": "FER-Autism/test/joy/0157_aug_1.jpg",
+    "category": "emotion",
+    "filename": "happy.jpg"
+  },
+  {
+    "id": "neutral",
+    "label": "Neutral (Calm Focus)",
+    "source": "FER-Autism/test/Natural/0721_aug_4.jpg",
+    "category": "emotion",
+    "filename": "neutral.jpg"
+  },
+  {
+    "id": "confused",
+    "label": "Confused (Cognitive Overload)",
+    "source": "FER-Autism/test/fear/1258_aug_1.jpg",
+    "category": "emotion",
+    "filename": "confused.jpg"
+  },
+  {
+    "id": "frustrated",
+    "label": "Frustrated (Distress)",
+    "source": "FER-Autism/test/anger/1 (10).jpg",
+    "category": "emotion",
+    "filename": "frustrated.jpg"
+  },
+  {
+    "id": "bored",
+    "label": "Bored (Low Arousal)",
+    "source": "FER-Autism/test/sadness/0371_aug_1.jpg",
+    "category": "emotion",
+    "filename": "bored.jpg"
+  },
+  {
+    "id": "low_attention",
+    "label": "Low Attention (Looks Away / Neutral)",
+    "source": "FADC/ASD/0001.jpg",
+    "category": "attention",
+    "filename": "low_attention.jpg"
+  },
+  {
+    "id": "profile_5pt",
+    "label": "Extreme Profile (RetinaFace 5pt Fallback)",
+    "source": "FADC/ASD/0000.jpg",
+    "category": "attention",
+    "filename": "profile_5pt.jpg"
+  },
+  {
+    "id": "focused_asd",
+    "label": "Focused ASD Child (478pt Mesh)",
+    "source": "FADC/ASD/00.jpg",
+    "category": "attention",
+    "filename": "focused_asd.jpg"
+  },
+  {
+    "id": "no_face",
+    "label": "No Face / Occluded Frame",
+    "source": "Synthetic blank frame",
+    "category": "edge",
+    "filename": "no_face.jpg"
+  }
+]

@@ -1,0 +1,46 @@
+# Secrets & Environment
+.env
+*.env
+!.env.example
+
+# Python / Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Node / Frontend Build
+node_modules/
+frontend/node_modules/
+frontend/dist/
+.vite/
+
+# Local Databases & Large Data / Weights
+data/
+*.db
+*.sqlite
+*.sqlite3
+ml/datasets/
+ml/checkpoints/
+*.pt
+*.pth
+*.task
+*.hdf5
+*.pkl
+*.joblib
+*.zip
+
+# Excluded Project Folders (not needed for deployment)
+research_paper/
+tests/
+png/
+backend/app/sample_videos/
+frontend/src/App_old_backup.jsx
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
