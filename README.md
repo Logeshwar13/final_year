@@ -63,11 +63,3 @@ Open **`http://localhost:5173`**.
 
 ---
 
-## Deployment (Vercel)
-
-1. Push this repo to GitHub (`https://github.com/Logeshwar13/final_year.git`).
-2. In **Vercel**, click **Add New → Project** and import `Logeshwar13/final_year`.
-3. Set **Root Directory** to `frontend`.
-4. Set **Framework Preset** to `Vite`, **Build Command** to `npm run build`, and **Output Directory** to `dist`.
-5. Click **Deploy**.
-   *(For the FastAPI ML backend, deploy `backend/` separately on a Python host such as Render, Railway, or Hugging Face Spaces and update the frontend API/WS base URL.)*
